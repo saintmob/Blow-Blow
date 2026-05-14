@@ -1,0 +1,8 @@
+{
+  "name": "Breathe: Spirit of the Wind",
+  "description": "A beautiful, dynamic mobile game where you blow into your microphone to guide a glowing spirit through a magical forest. Features dynamic difficulty and rich, responsive visuals.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
